@@ -1,0 +1,30 @@
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:70vh;
+}
+.login form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width:20%;
+    background-color: aqua;
+    height:40vh;
+      border-radius: 10px;
+    border:none;
+}
+.login input{
+    padding:1rem;
+    border-radius: 10px;
+    border:none;
+}
+.login input[type="submit"]{
+    background-color: yellow;
+    color: black;
+}
+.login input[type="submit"]:active{
+    background-color: rgb(60, 252, 42);
+    color: black;
+}

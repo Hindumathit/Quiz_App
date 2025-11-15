@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.Home>nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 1rem;
+}
+.Home h1{
+    color:rgb(243, 78, 37);
+    font-size: 1em;
+}
+.Home button{
+    background-color: aquamarine;
+    padding: 1em 2em;
+    border-radius: 10px;
+    border: none;
+    margin-right: 1em;
+}
+.Home button:active{
+    background-color: goldenrod;
+    color:black;
+}

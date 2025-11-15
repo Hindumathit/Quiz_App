@@ -1,0 +1,37 @@
+[
+    {
+        "id":1,
+        "question":"is java is object oriented language",
+        "option":["yes","no","may be","none"],
+        "correctanswer":"yes",
+        "youranswer":null
+    },
+     {
+        "id":2,
+        "question":"is java is object oriented language",
+        "option":["yes","no","may be","none"],
+        "correctanswer":"yes",
+        "youranswer":null
+    },
+     {
+        "id":3,
+        "question":"is java is object oriented language",
+        "option":["yes","no","may be","none"],
+        "correctanswer":"yes",
+        "youranswer":null
+    },
+     {
+        "id":4,
+        "question":"is java is object oriented language",
+        "option":["yes","no","may be","none"],
+        "correctanswer":"yes",
+        "youranswer":null
+    },
+     {
+        "id":5,
+        "question":"is java is object oriented language",
+        "option":["yes","no","may be","none"],
+        "correctanswer":"yes",
+        "youranswer":null
+    }
+]
